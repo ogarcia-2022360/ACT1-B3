@@ -1,0 +1,28 @@
+{
+  "name": "ACT1-B3",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/principal.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/principal.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "^11.5.1",
+      "onFail": "download"
+    }
+  },
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^20.12.7",
+    "@types/readline-sync": "^1.4.8",
+    "readline-sync": "^1.4.10",
+    "typescript": "^6.0.3"
+  }
+}
